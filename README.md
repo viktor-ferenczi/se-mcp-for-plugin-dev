@@ -1,3 +1,7 @@
+Obsolete, use the skills directly: https://github.com/CometWorks/skills
+
+---
+
 # MCP Server for Space Engineers Plugin Development
 
 For support please [join the SE Mods Discord](https://discord.gg/PYPFPGf3Ca).
